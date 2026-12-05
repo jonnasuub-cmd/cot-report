@@ -1,0 +1,30 @@
+Scored 2462 walk-forward COT observations.
+S&P 500: latest 2026-12-01 signal 2026-12-04 score +0.00 (Mixed); observations 445
+NASDAQ-100: latest 2026-12-01 signal 2026-12-04 score -1.00 (Mixed); observations 467
+VIX Futures: latest 2026-12-01 signal 2026-12-04 score +0.00 (Mixed); observations 467
+Russell 2000: latest 2026-12-01 signal 2026-12-04 score +0.00 (Mixed); observations 149
+Dow Jones: latest 2026-12-01 signal 2026-12-04 score +0.00 (Mixed); observations 467
+Gold: latest 2026-12-01 signal 2026-12-04 score +0.00 (Mixed); observations 467
+
+Regime bucket summary, 4w horizon:
+market  bucket  observations  avg_return_pct  hit_rate_pct  diff_vs_unconditional_pct  welch_t_stat_vs_rest
+ sp500   Mixed           326        0.973666     68.098160                  -0.070860             -0.507734
+ sp500 Caution            21       -0.354570     61.904762                  -1.399097             -1.438138
+ sp500 Risk-On            93        1.608843     68.817204                   0.564316              1.235589
+    nq   Mixed           410        1.377238     63.170732                  -0.103530             -1.291739
+    nq Risk-On            52        2.297060     71.153846                   0.816293              1.291739
+   vix   Mixed           463        6.549077     50.539957                   0.000000                   NaN
+   rty   Mixed           144        1.136423     59.722222                   0.000000                   NaN
+   dow   Mixed           462        0.713408     64.069264                   0.000000                   NaN
+  gold   Mixed           462        1.034670     56.277056                   0.000000                   NaN
+
+Score/return correlation summary, 4w horizon:
+market  observations  score_return_corr  score_return_hac_p_value  risk_on_minus_caution_avg_return_pct  risk_on_minus_caution_hac_p_value  drift_adjusted_accuracy_pct evidence_grade
+ sp500           440           0.098073                  0.162630                              1.963413                           0.137385                    53.744493        Unclear
+    nq           462           0.038623                  0.462259                                   NaN                                NaN                    54.255319   Insufficient
+   vix           463                NaN                       NaN                                   NaN                                NaN                          NaN   Insufficient
+   rty           144                NaN                       NaN                                   NaN                                NaN                          NaN   Insufficient
+   dow           462                NaN                       NaN                                   NaN                                NaN                          NaN   Insufficient
+  gold           462                NaN                       NaN                                   NaN                                NaN                          NaN   Insufficient
+
+Saved outputs to /home/runner/work/cot-report/cot-report/analysis/cot_legacy_regime_backtest_output
