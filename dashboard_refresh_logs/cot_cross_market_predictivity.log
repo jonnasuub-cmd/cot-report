@@ -1,0 +1,50 @@
+Saved /home/runner/work/cot-report/cot-report/analysis/cot_cross_market_predictivity_output/risk_exposure_predictivity_summary.csv
+Saved /home/runner/work/cot-report/cot-report/analysis/cot_cross_market_predictivity_output/latest_risk_exposure_signals.csv
+Saved /home/runner/work/cot-report/cot-report/analysis/cot_cross_market_predictivity_output/risk_exposure_predictivity_top_findings.csv
+Saved /home/runner/work/cot-report/cot-report/analysis/cot_cross_market_predictivity_output/net_position_side_predictivity.csv
+Saved /home/runner/work/cot-report/cot-report/analysis/cot_cross_market_predictivity_output/net_position_combined_vs_single_summary.csv
+Saved /home/runner/work/cot-report/cot-report/analysis/cot_cross_market_predictivity_output/net_position_combined_vs_single_top_findings.csv
+
+dataset            player    signal     target horizon   n  spearman_r  hac_t  hac_p  bucket_top_avg  bucket_bottom_avg  bucket_top_minus_bottom  evidence
+    tff Other Reportables   flow4_z NASDAQ-100     13w 484      -0.141 -3.127  0.002           2.971              5.661                   -2.690 supported
+    tff Other Reportables   flow4_z    S&P 500     13w 484      -0.132 -3.123  0.002           1.838              4.061                   -2.222 supported
+    tff Other Reportables trend13_z NASDAQ-100      4w 484      -0.183 -3.021  0.003           0.163              2.513                   -2.349 supported
+ legacy        Commercial     net_z NASDAQ-100      4w 497       0.152  2.462  0.014           1.902             -0.233                    2.134 supported
+ legacy        Commercial     net_z NASDAQ-100     13w 488       0.261  2.085  0.037           6.699             -0.084                    6.783 supported
+ legacy        Commercial     net_z NASDAQ-100     26w 475       0.290  1.989  0.047          13.429              3.214                   10.216 supported
+    tff    Non-reportable trend13_z NASDAQ-100     13w 475      -0.163 -1.963  0.050           3.670              6.575                   -2.905 supported
+ legacy     Nonreportable trend13_z NASDAQ-100     13w 475      -0.163 -1.963  0.050           3.670              6.575                   -2.905 supported
+    tff Other Reportables trend13_z    S&P 500      4w 484      -0.162 -2.642  0.008          -0.161              1.741                   -1.902 tentative
+    tff    Non-reportable trend13_z NASDAQ-100      4w 484      -0.139 -2.354  0.019           1.525              2.720                   -1.195 tentative
+ legacy     Nonreportable trend13_z NASDAQ-100      4w 484      -0.139 -2.354  0.019           1.525              2.720                   -1.195 tentative
+    tff   Leveraged Funds   flow4_z    S&P 500     26w 471       0.102  2.133  0.033           8.060              6.781                    1.279 tentative
+ legacy     Noncommercial     net_z NASDAQ-100      4w 497      -0.101 -2.121  0.034           0.710              2.204                   -1.494 tentative
+ legacy     Noncommercial     net_z NASDAQ-100     13w 488      -0.174 -1.958  0.050           2.293              6.415                   -4.122 tentative
+ legacy        Commercial     net_z    S&P 500     13w 488       0.211  1.930  0.054           4.298              0.316                    3.982 tentative
+    tff Other Reportables   flow1_z NASDAQ-100     13w 487      -0.061 -1.862  0.063           4.731              5.744                   -1.013 tentative
+ legacy     Noncommercial     net_z    S&P 500     13w 488      -0.140 -1.852  0.064           1.784              4.123                   -2.339 tentative
+ legacy        Commercial     net_z    S&P 500      4w 497       0.125  1.823  0.068           1.293             -0.047                    1.340 tentative
+ legacy     Noncommercial     net_z NASDAQ-100     26w 475      -0.284 -1.821  0.069           2.817             12.707                   -9.890 tentative
+    tff    Non-reportable trend26_z NASDAQ-100      4w 471      -0.151 -1.803  0.071           0.801              2.561                   -1.760 tentative
+
+dataset          player     target horizon   winner  combined_abs_side_edge_pp best_single_source_label  best_single_abs_side_edge_pp  combined_minus_best_single_abs_edge_pp  combined_hac_p  best_single_hac_p
+    tff Leveraged Funds NASDAQ-100     26w combined                      7.677             S&P 500 only                         7.363                                   0.313           0.399              0.354
+    tff Leveraged Funds    S&P 500     26w combined                      5.078             S&P 500 only                         3.959                                   1.120           0.390              0.480
+    tff Leveraged Funds NASDAQ-100     13w combined                      4.681             S&P 500 only                         3.772                                   0.909           0.353              0.528
+    tff Leveraged Funds    S&P 500     13w combined                      2.411             S&P 500 only                         1.563                                   0.848           0.444              0.693
+    tff Leveraged Funds NASDAQ-100      4w combined                      2.048       VIX only, inverted                         1.785                                   0.263           0.202              0.268
+ legacy      Commercial NASDAQ-100      4w combined                      1.271             S&P 500 only                         0.779                                   0.492           0.112              0.269
+    tff Leveraged Funds NASDAQ-100      1w combined                      0.659       VIX only, inverted                         0.299                                   0.360           0.268              0.606
+    tff Leveraged Funds    S&P 500      1w combined                      0.452          NASDAQ-100 only                         0.120                                   0.332           0.400              0.562
+ legacy      Commercial NASDAQ-100     26w   single                      4.551             S&P 500 only                         6.227                                  -1.676           0.148              0.035
+ legacy   Noncommercial NASDAQ-100     26w   single                      4.711             S&P 500 only                         5.707                                  -0.996           0.091              0.053
+ legacy   Noncommercial    S&P 500     26w   single                      3.908             S&P 500 only                         4.908                                  -1.001           0.037              0.007
+ legacy      Commercial    S&P 500     26w   single                      3.402             S&P 500 only                         4.890                                  -1.488           0.085              0.015
+ legacy   Nonreportable NASDAQ-100     26w   single                      2.531             S&P 500 only                         4.432                                  -1.901           0.482              0.192
+    tff  Non-reportable NASDAQ-100     26w   single                      2.531             S&P 500 only                         4.432                                  -1.901           0.482              0.192
+ legacy      Commercial NASDAQ-100     13w   single                      3.155       VIX only, inverted                         3.860                                  -0.704           0.152              0.036
+ legacy   Nonreportable    S&P 500     26w   single                      1.074          NASDAQ-100 only                         3.664                                  -2.590           0.675              0.020
+    tff  Non-reportable    S&P 500     26w   single                      1.074          NASDAQ-100 only                         3.664                                  -2.590           0.675              0.020
+ legacy   Noncommercial NASDAQ-100     13w   single                      1.558       VIX only, inverted                         3.626                                  -2.068           0.413              0.047
+ legacy   Nonreportable NASDAQ-100     13w   single                      1.722             S&P 500 only                         2.904                                  -1.182           0.463              0.199
+    tff  Non-reportable NASDAQ-100     13w   single                      1.722             S&P 500 only                         2.904                                  -1.182           0.463              0.199

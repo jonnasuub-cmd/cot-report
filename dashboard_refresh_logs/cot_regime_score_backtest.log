@@ -1,0 +1,25 @@
+Scored 1544 walk-forward COT observations.
+S&P 500: latest 2026-12-21 signal 2026-12-24 score -2.50 (Caution); observations 449
+NASDAQ-100: latest 2026-12-21 signal 2026-12-24 score +0.00 (Mixed); observations 471
+Russell 2000: latest 2026-12-21 signal 2026-12-24 score +0.00 (Mixed); observations 153
+Dow Jones: latest 2026-12-21 signal 2026-12-24 score +0.00 (Mixed); observations 471
+
+Regime bucket summary, 4w horizon:
+market  bucket  observations  avg_return_pct  hit_rate_pct  diff_vs_unconditional_pct  welch_t_stat_vs_rest
+ sp500   Mixed           270        1.213904     67.037037                   0.184068              0.939586
+ sp500 Caution           163        0.380969     67.484663                  -0.648867             -2.040782
+ sp500 Risk-On            10        6.636530     90.000000                   5.606694              4.731498
+    nq   Mixed           351        1.592162     64.672365                   0.115898              0.730228
+    nq Risk-On            88        1.623181     63.636364                   0.146917              0.264074
+    nq Caution            26       -0.585614     53.846154                  -2.061878             -1.660550
+   rty   Mixed           147        1.094687     59.183673                   0.000000                   NaN
+   dow   Mixed           465        0.696751     63.870968                   0.000000                   NaN
+
+Score/return correlation summary, 4w horizon:
+market  observations  score_return_corr  score_return_hac_p_value  risk_on_minus_caution_avg_return_pct  risk_on_minus_caution_hac_p_value  drift_adjusted_accuracy_pct evidence_grade
+ sp500           443           0.126891                  0.062524                              6.255561                           0.000000                    51.713396   Insufficient
+    nq           465           0.067340                  0.240843                              2.208795                           0.249018                    57.425743        Unclear
+   rty           147                NaN                       NaN                                   NaN                                NaN                          NaN   Insufficient
+   dow           465                NaN                       NaN                                   NaN                                NaN                          NaN   Insufficient
+
+Saved outputs to /home/runner/work/cot-report/cot-report/analysis/cot_regime_backtest_output
